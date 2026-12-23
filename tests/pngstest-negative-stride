@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/bash
 
 # Negative-stride test:
 # Bottom-up layout through all read/write paths.

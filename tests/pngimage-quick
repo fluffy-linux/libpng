@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/bash
 
 # pngimage-quick test:
 # Quick read validation against the pngsuite corpus.

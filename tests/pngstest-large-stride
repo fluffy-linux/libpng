@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/bash
 
 # Large-stride test:
 # Use stride_extra > 32767 to trigger row_bytes > 65535 for linear images.

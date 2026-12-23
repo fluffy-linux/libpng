@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/bash
 
 # pngimage-full test:
 # Exhaustive read validation against the pngsuite corpus.

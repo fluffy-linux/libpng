@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/bash
 
 st=0        # exit status (set to 1 if a test fails)
 skipped=

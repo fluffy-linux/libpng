@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/bash
 
 # pnggetset test:
 # Getter-to-setter roundtrips for various chunk types.

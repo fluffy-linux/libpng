@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/sw/bash/bin/bash
 
 # Negative-stride-extra test:
 # Bottom-up layout with non-aligned padding.
